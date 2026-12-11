@@ -1,7 +1,8 @@
 # MVP Roadmap
 
 ## Phase 0 — Repository bootstrap
-- Create private GitHub repository `ForgeMesh-AI`.
+- Repository created as `suremey768-create/-ForgeMesh-AI`.
+- Current GitHub visibility is public; switch to private before adding proprietary code or secrets if that is not intended.
 - Add architecture and project conventions.
 - Keep deployments disabled until explicit approval.
 
@@ -30,4 +31,4 @@
 - Export validation, metadata, LOD presets and asset library.
 
 ## Release policy
-No production deployment, domain connection, public release, or publishing to The Foundry Age without explicit user approval.
+No production deployment, domain connection, publishing to The Foundry Age, or external release without explicit user approval.
