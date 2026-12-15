@@ -2,6 +2,12 @@ name: Generate Blender Farm Island
 
 on:
   workflow_dispatch:
+  push:
+    branches:
+      - feat/blender-cloud-farm-island
+    paths:
+      - ".github/workflows/generate-blender-farm-island.yml"
+      - "tools/blender/**"
 
 permissions:
   contents: read
