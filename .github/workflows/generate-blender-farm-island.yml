@@ -1,0 +1,29 @@
+name: Generate Blender Farm Island
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  generate:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Blender
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y blender
+          blender --version
+      - name: Generate assets
+        run: |
+          mkdir -p artifacts
+          blender --background --python tools/blender/generate_farm_island.py -- --output-dir artifacts
+      - uses: actions/upload-artifact@v4
+        with:
+          name: farm-island-blender-prototype
+          path: artifacts/
+          if-no-files-found: error
+          retention-days: 7
